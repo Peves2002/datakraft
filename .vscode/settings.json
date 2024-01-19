@@ -1,40 +1,23 @@
 {
-  // JS
-  "javascript.updateImportsOnFileMove.enabled": "always",
-  // JSON
-  "[json]": {
-    "editor.defaultFormatter": "vscode.json-language-features"
+  "search.exclude": {
+    "**/.sst": true
   },
-  "[jsonc]": {
-    "editor.defaultFormatter": "vscode.json-language-features"
-  },
-  // Extension: Git
-  "git.rebaseWhenSync": true,
-  "git.autofetch": true,
-  "git.enableSmartCommit": true,
-  // Extension: Prettier
-  "prettier.requireConfig": true,
+  "task.allowAutomaticTasks": true,
+  "typescript.tsserver.experimental.enableProjectDiagnostics": true,
   "editor.defaultFormatter": "esbenp.prettier-vscode",
-  "editor.formatOnSave": true,
-  // Extension: ESLint
-  "editor.codeActionsOnSave": {
-    "source.fixAll.eslint": "explicit",
-    "source.organizeImports": "never"
-  },
-  "eslint.validate": [
-    "javascript",
-    "typescript",
-    "javascriptreact",
-    "typescriptreact"
-  ],
-  "eslint.format.enable": true,
-  // Package manager Configs
-  "eslint.packageManager": "yarn",
-  "npm.packageManager": "yarn",
-  // Extension: cSpell
-  "cSpell.words": [
-    "Customizer"
-  ],
-  "search-node-modules.path": "node_modules",
-  "markdown.extension.toc.updateOnSave": false
+  "typescript.preferences.importModuleSpecifier": "relative",
+  "typescript.tsdk": "node_modules/typescript/lib",
+  "debug.openDebug": "neverOpen",
+  "problems.autoReveal": true,
+  "terminal.integrated.hideOnStartup": "always",
+  "terminal.integrated.defaultProfile.windows": "Command Prompt",
+  "terminal.integrated.inheritEnv": false,
+  "jestrunner.configPath": "jest.unit.config.cjs",
+  "compile-hero.disable-compile-files-on-did-save-code": true,
+  "tasks": {
+    "label": "lint on open",
+    "type": "shell",
+    "command": "npm run lint",
+    "runOn": "folderOpen"
+  }
 }
