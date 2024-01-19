@@ -10,7 +10,6 @@ import CustomTextField from 'src/@core/components/mui/text-field'
 
 // ** Icon Imports
 import Icon from 'src/@core/components/icon'
-import AgregarAlumno from './DrawerAccion'
 import DrawerAccion from './DrawerAccion'
 
 const TablaEncabezado = () => {
@@ -29,7 +28,7 @@ const TablaEncabezado = () => {
         Exportar
       </Button>
       <Box sx={{ rowGap: 2, display: 'flex', flexWrap: 'wrap', alignItems: 'center' }}>
-        <CustomTextField sx={{ mr: 4 }} placeholder={`Buscar Alumno`} />
+        <CustomTextField sx={{ mr: 4 }} placeholder={`Buscar Reglamento`} />
         <DrawerAccion accion={'Añadir'} />
       </Box>
     </Box>
